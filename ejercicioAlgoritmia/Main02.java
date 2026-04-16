@@ -7,7 +7,7 @@ public class Main02 {
         Stack<String> camion = new Stack<>();
         Scanner sc = new Scanner(System.in);
         while (true) {
-            System.out.print("Ingrese el nombre del pack, tambien puede eliminar el ultimo pack agregado o salir para terminar: ");
+            System.out.print("Ingrese el nombre del pack, tambien puede eliminar el ultimo pack agregado o salir para terminar:\n ");
             String input = sc.nextLine();
 
             if (input.equals("salir")) {
